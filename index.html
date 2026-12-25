@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="no-referrer">
+    <title>Giorgio Bonfante | Il mio progetto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Giorgio Bonfante</h1>
+        <p>Informatica, fotografia e viaggi: la curiosità che mi guida alla scoperta di storia, cultura e arte.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Chi sono</h2>
+            <p>Sono nato ad Asunción, in Paraguay, e oggi studio per diventare sviluppatore Java. Mi piace imparare
+                costruendo progetti concreti, come questo sito.</p>
+            <p>Nel tempo libero faccio fotografie a livello amatoriale e montaggi video, e quando viaggio amo scoprire
+                la storia, la cultura e l'arte di un luogo. Queste passioni mi hanno insegnato attenzione al dettaglio e
+                cura del risultato finale, qualità che porto anche nel codice.</p>
+        </section>
+
+        <section>
+            <h2>Il mio progetto</h2>
+            <p>Ho realizzato questo sito da zero con HTML, CSS e JavaScript, per raccontare Asunción, la città dove sono
+                nato, attraverso foto, storia e video. Le fotografie sono scatti miei, il video è un montaggio che ho
+                realizzato io e il racconto storico parte dalla fondazione della città nel 1537.</p>
+            <p>Con questo progetto sto imparando a strutturare una pagina web, a creare un carosello in JavaScript per
+                scorrere le foto, a incorporare un video in modo sicuro e a pubblicare un sito online con GitHub Pages.
+                È un lavoro che continuo a migliorare, perché mi piace imparare costruendo cose concrete.</p>
+
+            <div class="carosello">
+                <button class="freccia sinistra" id="prec" aria-label="Foto precedente">&#10094;</button>
+
+                <figure class="slides">
+                    <img id="foto" src="foto/foto-1.jpg" alt="Foto 1">
+                    <figcaption id="didascalia"></figcaption>
+                </figure>
+
+                <button class="freccia destra" id="succ" aria-label="Foto successiva">&#10095;</button>
+                <p class="contatore" id="contatore"></p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Asunción, Madre de Ciudades</h2>
+
+            <h3>Prima della fondazione</h3>
+            <p>Prima dell'arrivo degli europei, le rive del fiume Paraguay erano abitate da popoli indigeni. In quella
+                zona vivevano i Carios, un gruppo guaraní di agricoltori che coltivavano mais e manioca. Lungo il fiume
+                si muovevano i Payaguá, abili navigatori in canoa, mentre nella regione del Chaco vivevano altri popoli,
+                come i Guaycurú. Il fiume era la strada principale e la fonte di vita.</p>
+
+            <h3>La fondazione</h3>
+            <p>Nel 1537 una spedizione spagnola, partita alla ricerca di una via verso le ricchezze delle Ande, risalì
+                il fiume. Il 15 agosto 1537, giorno dell'Assunzione di Maria, fu fondato un forte che prese il nome di
+                Nuestra Señora Santa María de la Asunción. Gli spagnoli furono accolti dai Carios, con cui nacquero
+                alleanze e legami familiari. Da quell'incontro nacque la società paraguaiana, che ancora oggi parla sia
+                spagnolo sia guaraní.</p>
+
+            <h3>Dopo la fondazione</h3>
+            <p>Asunción divenne presto il centro più importante della regione. Quando nel 1541 gli spagnoli
+                abbandonarono la prima Buenos Aires, i coloni si rifugiarono qui. Da Asunción partirono spedizioni che
+                fondarono altre città, tra cui la seconda Buenos Aires, Santa Fe e Santa Cruz de la Sierra. Per questo
+                la città è chiamata "Madre de Ciudades". Nel 1811 fu il cuore dell'indipendenza del Paraguay dalla
+                Spagna.</p>
+
+            <h3>Dopo l'indipendenza (1811-1864)</h3>
+            <p>Dopo il 1811 il Paraguay si chiuse in sé stesso. Governò per decenni José Gaspar Rodríguez de Francia
+                (dal 1814 al 1840), poi Carlos Antonio López (dal 1844 al 1862), che aprì il paese al mondo: Asunción
+                vide arrivare la ferrovia, il telegrafo e nuovi edifici pubblici, come il Palacio de los López.</p>
+
+            <h3>La guerra e la ricostruzione (1864-1900)</h3>
+            <p>La Guerra della Triplice Alleanza (1864-1870), contro Brasile, Argentina e Uruguay, fu devastante.
+                Asunción fu occupata dalle truppe brasiliane nel 1869 e il paese perse gran parte della popolazione.
+                Seguirono decenni di lenta ricostruzione, con la nascita dei partiti storici (Colorado e Liberale) e la
+                fondazione dell'Università Nazionale di Asunción nel 1889.</p>
+
+            <h3>Il Novecento, fino alla fine della dittatura</h3>
+            <ul>
+                <li><strong>Guerra del Chaco (1932-1935):</strong> il Paraguay combatté contro la Bolivia per il
+                    controllo della regione del Chaco e ne uscì vincitore, ma con enormi perdite.</li>
+                <li><strong>Guerra civile (1947):</strong> un periodo di forte instabilità politica.</li>
+                <li><strong>Dittatura di Alfredo Stroessner (1954-1989):</strong> quasi trentacinque anni di regime
+                    militare. Nel febbraio 1989 un colpo di stato pose fine alla dittatura. Nel 1992 furono scoperti ad
+                    Asunción gli "Archivos del Terror", documenti sulle repressioni di quegli anni.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Il mio video</h2>
+            <p>In questo video vorrei far conoscere la nostra meravigliosa capitale, Asunción, con i suoi contrasti e le
+                sue differenze, e il nostro Paese natale, il Paraguay.</p>
+            <a class="link-video" href="video.html">Asunción, il battito del tempo</a>
+        </section>
+    </main>
+
+    <footer>
+        <p class="firma">Giorgio Bonfante</p>
+        <p>Foto e testi: © <span id="anno"></span> Giorgio Bonfante</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

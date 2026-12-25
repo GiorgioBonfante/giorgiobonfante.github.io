@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="no-referrer">
+    <title>Asunción, il battito del tempo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Asunción, il battito del tempo</h1>
+        <p>Una frase che racconta il video.</p>
+    </header>
+
+    <main>
+        <section>
+            <div class="video-box">
+                <iframe src="https://www.youtube-nocookie.com/embed/Wv8tUUi7O40" title="Asunción, il battito del tempo"
+                    allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen
+                    referrerpolicy="strict-origin-when-cross-origin" loading="lazy"></iframe>
+            </div>
+            <p><a class="link-video" href="index.html">← Torna alla pagina principale</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p class="firma">Giorgio Bonfante</p>
+    </footer>
+</body>
+
+</html>
+
+.video-box {
+position: relative;
+aspect-ratio: 16 / 9;
+}
+
+.video-box iframe {
+position: absolute;
+inset: 0;
+width: 100%;
+height: 100%;
+border: 0;
+border-radius: 8px;
+}
+
+.link-video {
+display: inline-block;
+margin-top: .5rem;
+padding: .6rem 1.2rem;
+background: #0b2545;
+color: white;
+text-decoration: none;
+border-radius: 6px;
+border-bottom: 3px solid #c9a227;
+}
+
+.link-video:hover { background: #13807a; }
