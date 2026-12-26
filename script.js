@@ -1,6 +1,6 @@
 document.getElementById("anno").textContent = new Date().getFullYear();
 
-const totale = 94;
+const totale = 80;
 let corrente = 1;
 
 // Testi opzionali: scrivi solo per le foto che vuoi commentare
